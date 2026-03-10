@@ -1,0 +1,41 @@
+.carrusel {
+    position: relative;
+    max-width: 96.5%;
+    height: auto;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.carrusel-inner {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    height: 500px;
+}
+
+.carrusel-item {
+    min-width: 100%;
+}
+
+.btn {
+    position: absolute;
+    top: 75%;
+    transform: translateY(-50%);
+    color: rgb(66, 255, 1);
+    cursor: pointer;
+    font-size: 38px;
+    transition-duration: 0.4s;
+}
+
+.btn:hover {
+    color: rgb(27, 94, 3);
+    transition-duration: 0.2s;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
